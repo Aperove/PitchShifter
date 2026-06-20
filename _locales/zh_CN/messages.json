@@ -1,0 +1,17 @@
+{
+  "extName": { "message": "PitchShifter — 视频/音频变调(练唱·转调)" },
+  "extDescription": { "message": "给网页视频/音频实时变调,不改变速度。Rubber Band 专业级音质,练唱/转调/扒谱必备。免费开源,零数据收集。" },
+  "actionTitle": { "message": "PitchShifter 变调" },
+  "unitSemitones": { "message": "半音" },
+  "btnReset": { "message": "归零" },
+  "noteAdjust": { "message": "打开开关后拖动滑块即可变调(−12～+12 半音,不改变速度)。" },
+  "noteSilent": { "message": "没声音?在网页上点一下再试。" },
+  "noteDrm": { "message": "受 DRM 保护的流(Netflix / Spotify 等)无法处理。" },
+  "statusOff": { "message": "已关闭。打开开关开始变调。" },
+  "statusUnsupported": { "message": "连不上此页面。请刷新后重试;商店页 / chrome:// 等特殊页面不支持。" },
+  "statusCaptured": { "message": "已接管 $count$ 个音/视频", "placeholders": { "count": { "content": "$1" } } },
+  "statusNoMedia": { "message": "未检测到音视频,播放后会自动接管。" },
+  "engineRubberband": { "message": "Rubber Band 高音质" },
+  "engineSoundtouch": { "message": "SoundTouch 兼容模式" },
+  "enginePassthrough": { "message": "直通(无变调,排查中)" }
+}

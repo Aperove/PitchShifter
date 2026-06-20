@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PitchShifter</title>
+  <style>
+    :root {
+      --bg: #1e1f24;
+      --panel: #2a2c33;
+      --text: #e8e8ea;
+      --muted: #9aa0aa;
+      --accent: #6c8cff;
+      --accent-2: #8a6cff;
+      --warn: #ffcf6c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      width: 300px;
+      margin: 0;
+      padding: 14px 16px 16px;
+      font: 14px/1.4 -apple-system, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .title { font-size: 15px; font-weight: 600; }
+    .title span.brand { color: var(--accent); }
+
+    .switch { position: relative; display: inline-block; width: 44px; height: 24px; }
+    .switch input { display: none; }
+    .slider-sw {
+      position: absolute; cursor: pointer; inset: 0;
+      background: #4a4d57; border-radius: 24px; transition: .2s;
+    }
+    .slider-sw::before {
+      content: ""; position: absolute; height: 18px; width: 18px; left: 3px; top: 3px;
+      background: #fff; border-radius: 50%; transition: .2s;
+    }
+    input:checked + .slider-sw { background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+    input:checked + .slider-sw::before { transform: translateX(20px); }
+
+    .panel { background: var(--panel); border-radius: 10px; padding: 14px; margin-bottom: 10px; }
+    .panel.disabled { opacity: .5; pointer-events: none; }
+
+    .semis { text-align: center; font-size: 30px; font-weight: 700; letter-spacing: .5px; }
+    .semis small { font-size: 13px; color: var(--muted); font-weight: 400; }
+    .row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+    input[type="range"] { flex: 1; accent-color: var(--accent); }
+    button {
+      background: #3a3d47; color: var(--text); border: none; border-radius: 8px;
+      padding: 6px 10px; cursor: pointer; font-size: 14px;
+    }
+    button:hover { background: #474b57; }
+    .btns { display: flex; gap: 8px; margin-top: 10px; }
+    .btns button { flex: 1; }
+    .status { font-size: 12px; color: var(--muted); min-height: 16px; }
+    .warn { color: var(--warn); }
+    .note { font-size: 11px; color: var(--muted); margin-top: 10px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="head">
+    <div class="title">Pitch<span class="brand">Shifter</span> <span id="ver" style="font-size:10px;color:var(--muted);font-weight:400;"></span></div>
+    <label class="switch">
+      <input type="checkbox" id="toggle" />
+      <span class="slider-sw"></span>
+    </label>
+  </div>
+
+  <div class="panel" id="panel">
+    <div class="semis"><span id="semisVal">0</span> <small data-i18n="unitSemitones">semitones</small></div>
+    <div class="row">
+      <button id="minus">−</button>
+      <input type="range" id="range" min="-12" max="12" step="1" value="0" />
+      <button id="plus">＋</button>
+    </div>
+    <div class="btns">
+      <button id="reset" data-i18n="btnReset">Reset</button>
+    </div>
+  </div>
+
+  <div class="status" id="status"></div>
+  <div class="note">
+    <div data-i18n="noteAdjust">Turn on, then drag to shift −12…+12 semitones (speed unchanged).</div>
+    <div data-i18n="noteSilent">No sound? Click once on the page.</div>
+    <div data-i18n="noteDrm">DRM streams (Netflix / Spotify, etc.) can't be processed.</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+PitchShifter
+Copyright (C) 2026 Aperove
+
+This product is licensed under the GNU General Public License v2.0 or later
+(see the LICENSE file).
+
+This product bundles the following third-party components:
+
+1. Rubber Band Library
+   © Particular Programs Ltd (Breakfast Quay)
+   https://breakfastquay.com/rubberband/
+   License: GPL-2.0-or-later (commercial license also available from the authors)
+   Bundled as WebAssembly via rubberband-wasm:
+   https://github.com/Daninet/rubberband-wasm
+   Files: src/vendor/rubberband.esm.js, src/vendor/rubberband.wasm
+
+2. SoundTouch / SoundTouchJS  (fallback engine)
+   © Olli Parviainen, Ryan Berdeen, Jakub Fiala, Steve 'Cutter' Blades
+   https://github.com/cutterbl/SoundTouchJS
+   License: LGPL-2.1
+   File: src/vendor/soundtouch.js
+
+Full source code: https://github.com/Aperove/PitchShifter

@@ -1,0 +1,21 @@
+{
+  "name": "pitchshifter",
+  "version": "0.4.0",
+  "description": "浏览器扩展:实时给网页视频/音频变调(不变速),Rubber Band 高音质,练唱用。",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "vendor": "node -e \"const fs=require('fs');fs.copyFileSync('node_modules/rubberband-wasm/dist/index.esm.js','src/vendor/rubberband.esm.js');fs.copyFileSync('node_modules/rubberband-wasm/dist/rubberband.wasm','src/vendor/rubberband.wasm');console.log('vendored rubberband esm+wasm')\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aperove/PitchShifter.git"
+  },
+  "homepage": "https://github.com/Aperove/PitchShifter#readme",
+  "bugs": {
+    "url": "https://github.com/Aperove/PitchShifter/issues"
+  },
+  "devDependencies": {
+    "rubberband-wasm": "^3.3.0"
+  }
+}

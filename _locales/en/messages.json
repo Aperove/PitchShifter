@@ -1,0 +1,17 @@
+{
+  "extName": { "message": "PitchShifter — Video & Audio Pitch Shifter" },
+  "extDescription": { "message": "Real-time pitch shifting for web video & audio — change key, not speed. Pro-grade Rubber Band quality, free & open source." },
+  "actionTitle": { "message": "PitchShifter" },
+  "unitSemitones": { "message": "semitones" },
+  "btnReset": { "message": "Reset" },
+  "noteAdjust": { "message": "Turn on, then drag to shift −12…+12 semitones (speed unchanged)." },
+  "noteSilent": { "message": "No sound? Click once on the page." },
+  "noteDrm": { "message": "DRM streams (Netflix / Spotify, etc.) can't be processed." },
+  "statusOff": { "message": "Off. Flip the switch to start." },
+  "statusUnsupported": { "message": "Can't reach this page. Refresh and retry; special pages (store / chrome://) aren't supported." },
+  "statusCaptured": { "message": "Processing $count$ media", "placeholders": { "count": { "content": "$1" } } },
+  "statusNoMedia": { "message": "No media detected — it'll attach automatically once you play." },
+  "engineRubberband": { "message": "Rubber Band (high quality)" },
+  "engineSoundtouch": { "message": "SoundTouch (compatibility)" },
+  "enginePassthrough": { "message": "Passthrough (no shift, diagnosing)" }
+}
